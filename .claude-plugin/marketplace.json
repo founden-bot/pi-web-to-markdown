@@ -1,0 +1,12 @@
+{
+  "name": "suprsonic-docs",
+  "owner": { "name": "Suprsonic", "email": "support@suprsonic.ai" },
+  "metadata": { "description": "Read public documentation as Markdown and save a set of sources for a coding project." },
+  "plugins": [
+    {
+      "name": "web-to-markdown",
+      "source": "./",
+      "description": "Convert a public URL to Markdown without a key or save a resumable set of docs with Suprsonic."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "pi-web-to-markdown",
+  "version": "1.0.0",
+  "description": "Turn public URLs into Markdown with source links. Preview one page without a key or save a resumable batch of docs. Suprsonic skill for Pi, Claude Code, Gemini CLI and Perplexity Computer.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Suprsonic <support@suprsonic.ai>",
+  "repository": "github:founden-bot/pi-web-to-markdown",
+  "homepage": "https://suprsonic.ai/batch?workflow=web-scrape&utm_source=pi-web-to-markdown&utm_medium=package",
+  "keywords": ["pi-package", "pi-skill", "agent-skills", "web-scraping", "url-to-markdown", "documentation", "claude-code", "gemini-cli", "perplexity", "suprsonic"],
+  "engines": { "node": ">=20" },
+  "files": ["skills"],
+  "pi": { "skills": ["./skills"] },
+  "bin": { "pi-web-to-markdown": "skills/web-to-markdown/scripts/read.mjs" },
+  "scripts": { "test": "node --test" }
+}

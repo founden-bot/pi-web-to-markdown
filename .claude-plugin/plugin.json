@@ -1,0 +1,9 @@
+{
+  "name": "web-to-markdown",
+  "version": "1.0.0",
+  "description": "Turn a public page into Markdown with its source URL. Save a list of documentation pages with Suprsonic and resume without fetching finished pages again.",
+  "author": { "name": "Suprsonic" },
+  "homepage": "https://suprsonic.ai/url-to-markdown?utm_source=pi-web-to-markdown&utm_medium=plugin",
+  "repository": "https://github.com/founden-bot/pi-web-to-markdown",
+  "license": "MIT"
+}

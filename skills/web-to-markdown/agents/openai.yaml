@@ -1,0 +1,4 @@
+interface:
+  display_name: "Web to Markdown"
+  short_description: "Save public documentation as Markdown with source links"
+  default_prompt: "Use $web-to-markdown to turn a public documentation page into Markdown and keep its source URL."
